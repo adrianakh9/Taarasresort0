@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <title>Stories - TAARAS RESORT</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Cinzel|Fauna+One">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Cinzel', 'Fauna+One';
+      margin: 0;
+      background: #f4ebd3;
+    }
+
+    header h1 {
+      font-size: 64px;
+      text-align: center;
+      padding: 30px 0 10px;
+      color: #432820; /* Changed COZYO text color */
+      font-weight: bold;
+      text-shadow: 1px 1px 4px #a8dadc;
+    }
+
+    nav {
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      background-color: #432820; /* Menu background color */
+    }
+
+    nav .nav-link {
+        color: white;
+	font-weight: bold;
+	font-size: 18px;
+    }
+
+    h2 {
+      text-align: center;
+      color: #432820;
+      margin-top: 40px;
+    }
+
+    .gallery-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .responsive {
+      flex: 0 0 25%;
+      box-sizing: border-box;
+    }
+
+    .responsive:nth-child(4) {
+      flex: 0 0 25%;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    @media only screen and (max-width: 700px) {
+      .responsive {
+        flex: 0 0 90%;
+      }
+    }
+
+    div.gallery {
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      overflow: hidden;
+      background: #fff;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    div.gallery:hover {
+      transform: scale(1.03);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+      border-color: #0077b6;
+    }
+
+    div.gallery img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    div.desc {
+      padding: 15px;
+      text-align: center;
+      background-color: #f1f1f1;
+      font-weight: 500;
+      color: #333;
+    }
+
+
+    .size-select {
+      margin-top: 10px;
+      width: 100px;
+      padding: 4px 6px;
+      font-size: 12px;
+    }
+
+    footer {
+      background-color: #432820; /* Changed footer background color */
+      color: white;
+    }
+
+    footer a {
+      color: #adb5bd;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: white;
+      text-decoration: underline;
+    }
+
+    footer i {
+      margin-right: 8px;
+    }
+
+    footer .row {
+      display: flex;
+      flex-wrap: wrap;
+    }
+
+    .bg-custom-dark { /* Added custom class for navbar background */
+      background-color: #432820 !important;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>TAARAS RESORT</h1>
+  </header>
+
+  <nav class="navbar navbar-expand-sm bg-custom-dark navbar-dark"> <div class="container">
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#mainNavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-between" id="mainNavbar">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="story.html">Stories</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-toggle="dropdown">CATEGORIES</a>
+            <div class="dropdown-menu">
+              <a class="dropdown-item" href="men.html">BOOKING</a>
+              <a class="dropdown-item" href="women.html">SELF CHECK-IN</a>
+            </div>
+          <li class="nav-item"><a class="nav-link" href="locateus.html">Locate Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+        </ul>
+        <ul class="navbar-nav ml-3">
+            <li class="nav-item"><a id="cart-link" class="nav-link" href="cart6.html">🛒 Cart (<span id="cart-count">0</span>)</a></li>
+            <li class="nav-item"><a class="btn btn-outline-light ml-2" href="login.html">Login</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="container my-5" data-aos="fade-up">
+    <div class="row align-items-center">
+      <div class="col-md-6" style="text-align: justify;">
+        <h2>Stories</h2>
+        <p>
+          The resort hides away from the outside world just off the east coast of tropical Malaysia. The word ‘TAARA’ comes from the 4000 year old Sanskrit language - meaning ‘Goddess of the sea’, ‘The star’ and ‘The apple of my eye'.
+        </p>
+        <p>
+         The resort houses 125 stylish suites and rooms, as well as a stunning five-bedroom private villa perched high up on the cliff overlooking the ocean and resort below. This is your ‘home away from home’ where a team of highly dedicated staff will assist you at all times.
+        </p>
+        <p>
+          In this section, we share the stories behind our brand, the creative process, and inspiring experiences from the teams with pride. Because to us, a resort is more than just a stay, it is a symbol of a journey.
+        </p>
+      </div>
+
+      <div class="col-md-6 text-center">
+        <img src="images2/sty1.jpg" alt="Story Image" class="img-fluid rounded">
+      </div>
+    </div>
+  </section>
+
+  <section class="container my-5" data-aos="fade-up">
+    <div class="row align-items-center">
+      <div class="col-md-6 text-center mb-3 mb-md-0">
+        <img src="images2/sty2.jpg" alt="Brand Image" class="img-fluid rounded">
+      </div>
+
+      <div class="col-md-6" style="text-align: justify;">
+        <h2>The Beginning of Our Brand</h2>
+        <p>The Taaras Beach & Spa Resort was born from a simple vision: to create a peaceful island escape where guests can reconnect with nature, relax in comfort, and experience the true beauty of the Malaysian tropics. Located on the pristine shores of Redang Island, The Taaras began as a sanctuary designed to blend luxury with the untouched environment of crystal-clear waters, white sandy beaches, and lush rainforest surroundings.</p>
+</p>
+Over the years, what started as a seaside retreat has grown into a renowned resort known for its warm hospitality, breathtaking scenery, and unforgettable island experiences.</p>
+
+        <h2>Our Resort experience</h2>
+        <p>Every stay at The Taaras is carefully crafted to deliver comfort, relaxation, and authenticity. From elegantly designed rooms with ocean views to thoughtfully curated dining and recreational activities, every detail focuses on guest satisfaction.</p>
+</p>
+Our team is committed to providing personalized service, whether it’s arranging snorkeling adventures, spa treatments, or cultural experiences. We aim to ensure that every guest not only enjoys a holiday, but also creates meaningful memories that last long after they leave the island.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="container my-5" data-aos="fade-up">
+    <div class="row align-items-center">
+      <div class="col-md-6" style="text-align: justify;">
+        <h2>Guest Highlights</h2>
+        <p>Our greatest pride comes from the guests who choose The Taaras as their island getaway. From honeymooners and families to corporate retreats and solo travelers, we have had the privilege of welcoming visitors from around the world.</p>
+</p>
+Their stories of relaxation, discovery, and connection inspire us to continuously enhance our services. Each smile, review, and returning guest reflects our dedication to excellence, comfort, and heartfelt hospitality.</p>
+        <h2>Challenges We Have Overcome</h2>
+        <p>Like any journey, our growth has not been without challenges. Operating on an island comes with unique obstacles, from environmental preservation to logistical limitations. However, these challenges have strengthened our commitment to sustainability, innovation, and service quality.</p>
+</p>
+By embracing eco-friendly practices, improving operational efficiency, and adopting digital solutions such as online and mobile check-in systems, The Taaras continues to evolve while protecting the natural beauty that makes our resort truly special.</p>
+      </div>
+      <div class="col-md-6 text-center">
+        <img src="images2/sty5.jpg" alt="Story Image" class="img-fluid rounded">
+      </div>
+    </div>
+  </section>
+
+  <section class="container my-5" data-aos="fade-up">
+    <div class="row align-items-center">
+      <div class="col-md-6 text-center mb-3 mb-md-0">
+        <img src="images2/sty4.jpg" alt="Brand Image" class="img-fluid rounded">
+      </div>
+
+      <div class="col-md-6" style="text-align: justify;">
+        <h2>Our Mission and Vision</h2>
+        <p>Our mission is to provide an unparalleled escape that rejuvenates the soul. We believe that luxury is not just about fine linens and gourmet dining, but about the quality of the moments you spend here. Looking ahead, we aim to lead the way in sustainable tourism, ensuring that the vibrant coral reefs and lush greenery of our home remain pristine for generations to come.</p>
+
+        <h2>Behind the Scenes</h2>
+        <p>Behind every guest’s smile is a dedicated team working around the clock. From our master chefs crafting local delicacies to our dive masters who know every inch of the reef, everyone plays a vital role. We take pride in the "Taaras Touch"—a commitment to personalized service and attention to detail that makes every stay unforgettable.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="container my-5" data-aos="fade-up">
+    <div class="row align-items-center">
+      <div class="col-md-6" style="text-align: justify;">
+        <h2>Giving Back to The Community</h2>
+        <p>We believe in growing together with our community. That is why we actively support local marine conservation projects, school programs, and island initiatives whenever we can. It’s not just about business; it’s about protecting our environment, empowering the local youth, and building stronger connections through a shared love for our island.</p>
+      </div>
+      <div class="col-md-6 text-center">
+        <img src="images2/sty3.jpg" alt="Story Image" class="img-fluid rounded">
+      </div>
+    </div>
+  </section>
+
+
+  <footer>
+    <div class="container py-4">
+      <div class="row">
+
+        <div class="col-md-4 mb-4">
+          <h5>Follow Us</h5>
+          <p>Stay connected through our social platforms:</p>
+          <a href="https://www.facebook.com" class="text-white d-block"><i class="fab fa-facebook-f"></i> Facebook</a>
+          <a href="https://www.instagram.com/" class="text-white d-block"><i class="fab fa-instagram"></i> Instagram</a>
+          <a href="https://www.tiktok.com/en/" class="text-white d-block"><i class="fab fa-tiktok"></i> TikTok</a>
+          <a href="https://www.youtube.com/" class="text-white d-block"><i class="fab fa-youtube"></i> YouTube</a>
+        </div>
+        <div class="col-md-4 mb-4">
+          <h5>Our Mission</h5>
+          <p>At Taaras Resort, we aim to make sure you enjoy your stay. Our passion for cozy and luxury stay drives our commitment to quality and creativity.</p>
+        </div>
+        <div class="col-md-4 mb-4">
+          <h5>Customer Service</h5>
+          <p>Email: TAARASRESORT@gmail.com</p>
+	  <p>Phone: +60 4-733 4567</p>
+	  <p>Fax: +60 4-733 7890</p>
+          <p><a href="#">FAQs</a>
+        </div>
+      </div>
+      <div class="text-center mt-3">
+        <small>© 2025 TAARAS RESORT. All rights reserved.</small>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 800, // animation duration
+      once: true,    // whether animation should happen only once - while scrolling down
+    });
+
+    // Function to update cart count in the navbar
+    function updateCartCount() {
+        let cartItems = JSON.parse(localStorage.getItem('shoppingCart')) || [];
+        const cartCount = cartItems.reduce((total, item) => total + item.quantity, 0);
+        document.getElementById('cart-count').textContent = cartCount;
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+        updateCartCount(); // Initial update of cart count
+    });
+  </script>
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        document.querySelectorAll('.cart-button').forEach(button => {
+            button.addEventListener('click', (event) => {
+                const productElement = event.target.closest('.gallery'); // Changed from .gallery-item to .gallery
+                if (productElement) {
+                    const productName = productElement.getAttribute('data-name');
+                    const productPrice = parseFloat(productElement.getAttribute('data-price').replace('RM', ''));
+
+                    // For merchandise, you might not have a size, or it could be 'One Size'
+                    const productSize = 'One Size'; // Default size for caps, or add a select if different sizes are available
+
+                    const item = {
+                        id: Date.now(), // Unique ID for the item
+                        name: productName,
+                        price: productPrice,
+                        quantity: 1,
+                        size: productSize
+                    };
+
+                    let cartItems = JSON.parse(localStorage.getItem('shoppingCart')) || [];
+
+                    // Check if item already exists in cart (same name and size/type)
+                    // If a user can add the *exact same* cap multiple times, you might want to allow that.
+                    // For now, let's assume if it's the exact same product name and size, increment quantity.
+                    const existingItemIndex = cartItems.findIndex(cartItem =>
+                        cartItem.name === item.name && cartItem.size === item.size
+                    );
+
+                    if (existingItemIndex > -1) {
+                        cartItems[existingItemIndex].quantity += 1; // Increment quantity if item exists
+                    } else {
+                        cartItems.push(item); // Add new item if it doesn't exist
+                    }
+
+                    localStorage.setItem('shoppingCart', JSON.stringify(cartItems));
+
+                    // Optional: Provide visual feedback that the item was added
+                    alert(`${productName} added to cart!`);
+
+                    // Optional: If you want to update the cart count in the header immediately
+                    updateCartCountDisplay(); // Call a function to refresh the cart count
+
+                    // No redirection here. User stays on the product page.
+                    // If you want to redirect after adding, uncomment the line below:
+                    // window.location.href = 'cart6.html';
+                }
+            });
+        });
+
+        // Function to update the cart count in the navbar (assuming cart-count span exists)
+        function updateCartCountDisplay() {
+            const cartCountElement = document.getElementById('cart-count');
+            if (cartCountElement) {
+                const cartItems = JSON.parse(localStorage.getItem('shoppingCart')) || [];
+                const totalItems = cartItems.reduce((sum, item) => sum + item.quantity, 0);
+                cartCountElement.textContent = totalItems;
+            }
+        }
+
+        // Call this when the page loads to show the initial cart count
+        updateCartCountDisplay();
+    });
+</script>
+</body>
+</html>
